@@ -6,5 +6,5 @@
 * [main.py](https://github.com/kulcsarbence/Raspberry/wiki/main.py)
 * [addCard.py](https://github.com/kulcsarbence/Raspberry/wiki/addCard.py)
 * [removeCard.py](https://github.com/kulcsarbence/Raspberry/wiki/removeCard.py)
-* [html](https://github.com/kulcsarbence/Raspberry/wiki/html)
+* [/html](https://github.com/kulcsarbence/Raspberry/wiki/html)
 * [pinout](https://github.com/kulcsarbence/Raspberry/wiki/pinout)
