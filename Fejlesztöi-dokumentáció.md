@@ -5,7 +5,7 @@ A dokumentáció következő soraiban végigmegyünk a mellékelt fájlok főbb 
 
 ### Mindenek előtt a projekt a létrehozásához a következő python library-k használtuk fel, ezek hiányában a kód (módosítások nélkül) nem biztosít sikeres működést:
 - [pirc522](https://github.com/ondryaso/pi-rc522): egy python library a Raspberry és a rc522 rfid olvasó közötti kommunikációhoz
-- [tweepy](https://github.com/tweep/tweepy): python library a Twitter szerverekhez való autentikációhoz és a tweet-ek küldéséhez
+- [tweepy](https://github.com/tweepy/tweepy): python library a Twitter szerverekhez való autentikációhoz és a tweet-ek küldéséhez
 - MySqlConnector: az adatbázissal való kommunikációra szolgál
 
 A különböző fájlok magyarázatáért, leírásáért kattintson az oldalsó sávon a fájl nevére vagy keresse ki a következő listából:
