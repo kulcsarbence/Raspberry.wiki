@@ -4,7 +4,7 @@ A projekt célja egy "okos parkólo rendszer fejlesztése volt, melyet a _Mikroe
 A dokumentáció következő soraiban végigmegyünk a mellékelt fájlok főbb részein és megpróbálunk fényt deríteni a kód belső működésére, algoritmusaira. Továbbá kitérünk az általunk definiált pin kiosztásra is (mely sok esetben akár változtatható a kód módosításával).
 
 ### Mindenek előtt a projekt a létrehozásához a következő python library-k használtuk fel, ezek hiányában a kód (módosítások nélkül) nem biztosít sikeres működést:
-- [pirc522](https://github.com/ondyraso/pi-rc522): egy python library a Raspberry és a rc522 rfid olvasó közötti kommunikációhoz
+- [pirc522](https://github.com/ondryaso/pi-rc522): egy python library a Raspberry és a rc522 rfid olvasó közötti kommunikációhoz
 - [tweepy](https://github.com/tweep/tweepy): python library a Twitter szerverekhez való autentikációhoz és a tweet-ek küldéséhez
 - MySqlConnector: az adatbázissal való kommunikációra szolgál
 
