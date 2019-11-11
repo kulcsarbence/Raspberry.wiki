@@ -19,7 +19,7 @@ trigPin = 35    # szenzor trigger
 echoPin = 37    # szenzor echo 
 gLedPin = 38    # zöld led pin
 rLedPin = 40    # piros led pin
-gatePin = 39    # kapu trigger pin
+gatePin = 36   # kapu trigger pin
 ```
 Az LCD kijelző pinjei előre definiáltak:
 
