@@ -7,6 +7,6 @@ Miután technikusi kollégánk végzet a rendszer beépítésével, annak vezet�
 ### Hogyan adhatok hozzá / törölehetek kártyákat az adatbázisomhoz?
 Ha ön egy új kártyát szeretne hozzá adni vagy egy már meglevőt törölni a rendszerből nincs más dolga mint rácsatlakozni egy internetes hálózatra melyre a rendszer is csatlakoztatva lett és az önnek installáláskor kibocsájtott ip címet beírni bármely böngésző címsorába, ezt követően a következő weboldal fogadja.
  
-*** image here ***
+![***sample website image***](https://github.com/vbence121/Raspberry/blob/master/wiki/sample.png)
 
 Itt nincs más dolga mint a megfelelő beviteli mezőbe beütni a kérdéses kártya vagy kártyák UID sorszámát és a várt esemény mér végbe is ment.
